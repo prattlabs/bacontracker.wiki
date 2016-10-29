@@ -126,13 +126,6 @@ RESPONSE BODY
 > DELETE /api/projects?projName=name  
 > EXAMPLE: DELETE /api/projects?projName=bacontracker  
 
-BODY  
-```
-{
-	"projName": <unique project name>,
-	"projDescription": <a project description>
-}
-```
 RESPONSE BODY  
 ```
 {
