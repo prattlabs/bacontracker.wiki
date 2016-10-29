@@ -71,8 +71,8 @@ RESPONSE BODY
 
 ## Projects
 ### Get a project
-> GET /api/projects/projName  
-> EXAMPLE: GET /api/prjects/bacontracker
+> GET /api/projects?projName=<name>
+> EXAMPLE: GET /api/prjects/?projName=bacontracker
 
 RESPONSE BODY  
 ```
@@ -103,8 +103,8 @@ RESPONSE BODY
 ```
 
 ### Put a project
-> POST /api/projects/projName
-> EXAMPLE: PUT /api/projects/bacontracker  
+> PUT /api/projects?projName=<name>
+> EXAMPLE: PUT /api/projects?projName=bacontracker  
 
 BODY  
 ```
@@ -122,9 +122,9 @@ RESPONSE BODY
 }
 ```
 
-### Put a project
-> POST /api/projects/projName
-> EXAMPLE: DELETE /api/projects/bacontracker  
+### Delete a project
+> DELETE /api/projects?projName=<name>
+> EXAMPLE: DELETE /api/projects?projName=bacontracker  
 
 BODY  
 ```
