@@ -49,26 +49,6 @@ RESPONSE BODY
 }
 ```
 
-### Whoami
-> GET /api/whoami  
-
-BODY  
-```
-{
-	"form-username": <username>,
-	"form-password": <password>,
-	"form-password2": <confirmed password>
-}
-```
-RESPONSE BODY  
-```
-{
-	"username": <username>,
-	"projects": <array of project objects>,
-	"colabProjects": <array of project objects>
-}
-```
-
 ## Projects
 ### Get a project
 > GET /api/projects?pname=name  
@@ -135,5 +115,108 @@ RESPONSE BODY
 }
 ```
 ## Issues
+### Get an issue
+> GET /api/projects?pname=name&inum=issue_number  
+> EXAMPLE: GET /api/projects?pname=bacontracker&inum=13  
 
-## Users
+RESPONSE BODY  
+```
+{
+	"title": <issue name>,
+	"description": <the issue description>,
+	"number": <the issue number within the project>,
+	"state": <enumerator for resolved, open, closed, etc>,
+	"assignee": <the username of the assignee>,
+}
+```
+
+### Post an project
+> POST /api/projects
+
+BODY  
+```
+{
+	"ititle": <title of the issue>,
+	"idescription": <description of the issue>
+}
+```
+RESPONSE BODY  
+```
+{
+	"title": <issue name>,
+	"description": <the issue description>,
+	"number": <the issue number within the project>,
+	"state": <enumerator for resolved, open, closed, etc>,
+	"assignee": <the username of the assignee>,
+}
+```
+
+### Put an issue
+> PUT /api/projects?pname=name&inum=issue_number  
+> EXAMPLE: PUT /api/projects?pname=bacontracker&inum=13  
+
+BODY  
+```
+{
+	"ititle": <title of the issue>,
+	"idescription": <description of the issue>
+	"istate": <enumerator for resolved, open, closed, etc>,
+	"iassignee": <the username of the user assigned to the issue>
+}
+```
+RESPONSE BODY  
+```
+{
+	"title": <issue name>,
+	"description": <the issue description>,
+	"number": <the issue number within the project>,
+	"state": <enumerator for resolved, open, closed, etc>,
+	"assignee": <the username of the assignee>,
+}
+```
+
+### Delete an issue
+> DELETE /api/projects?pname=name&inum=issue_number  
+> EXAMPLE: DELETE /api/projects?pname=bacontracker&inum=13  
+
+RESPONSE BODY  
+```
+{
+	"title": <issue name>,
+	"description": <the issue description>,
+	"number": <the issue number within the project>,
+	"state": <enumerator for resolved, open, closed, etc>,
+	"assignee": <the username of the assignee>,
+}
+```
+## Current User
+### Get the Current User
+> GET /api/currentUser  
+
+RESPONSE BODY  
+```
+{
+	"username": <username>,
+	"projects": <array of project objects>,
+	"colabProjects": <array of project objects>
+}
+```
+
+### Put the Current User
+> PUT /api/currentUser  
+
+BODY
+```
+{
+	uname: <new username>
+	... (We can add other fields here later)
+{
+```
+RESPONSE BODY  
+```
+{
+	"username": <username>,
+	"projects": <array of project objects>,
+	"colabProjects": <array of project objects>
+}
+```
