@@ -1,10 +1,10 @@
 ## Misc
 ### Login
 POST /api/login  
-`{  
-	"form-username": "carchase",  
-	"form-password": "bacon"  
-}`  
+`{`
+`	"form-username": "carchase",`
+`	"form-password": "bacon"`
+`}`
 
 ## Projects
 
