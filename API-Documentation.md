@@ -1,7 +1,7 @@
 ## Misc
 ### Login
 POST /api/login
-`{\n
+`{<br>
 	"form-username": "carchase",
 	"form-password": "bacon"
 }`
