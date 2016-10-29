@@ -89,8 +89,8 @@ RESPONSE BODY
 BODY  
 ```
 {
-	"projName": <unique project name>,
-	"projDescription": <a project description>
+	"pname": <unique project name>,
+	"pdescription": <a project description>
 }
 ```
 RESPONSE BODY  
@@ -109,8 +109,8 @@ RESPONSE BODY
 BODY  
 ```
 {
-	"projName": <unique project name>,
-	"projDescription": <a project description>
+	"pname": <unique project name>,
+	"pdescription": <a project description>
 }
 ```
 RESPONSE BODY  
